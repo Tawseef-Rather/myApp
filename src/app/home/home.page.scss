@@ -1,0 +1,271 @@
+header{
+  background: #101113;
+  padding-top: var(--ion-safe-area-top);
+  padding-left: 1%;
+  padding-right: 1%;
+  width: 100%;
+  box-sizing: border-box;
+}
+.header-toolbar{
+  --min-height: auto;
+  --background: #101113;
+  --color: rgb(255, 255, 255);
+  font-family: sans-serif;
+}
+ion-content{
+  --background: #101113;
+}
+#header{
+  padding: 0;
+  margin: 0;
+}
+
+#top-head{
+  --min-height: auto;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2%;
+  margin-left: 2.7%;
+  margin-right: 1%;
+}
+.avatar{
+  --padding-start: 0 !important;
+  --padding-end: 0 !important;
+  margin: 0 !important;
+  width: 45px;
+  height: 45px;
+  --box-shadow: none !important;
+  --background: none !important;
+}
+.user-profile-icon{
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.location-icon{
+  filter: invert(1);
+  width: 20px;
+  height: 20px;
+}
+.menu{
+  width: 40px !important;
+  height: 40px !important;
+  --border-radius: 50% !important;
+
+  // 2. Strip default platform paddings and min-widths
+  --padding-top: 1px !important;
+  --padding-bottom: 1px !important;
+  --padding-start: 1px !important;
+  --padding-end: 1px !important;
+  margin: 0;
+  min-width: 40px !important; /* Prevents iOS/Android shrinking */
+
+  // 3. Styling (Matching your dark theme)
+  --background: rgba(255, 255, 255, 0.08) !important; /* Subtle translucent background */
+  --color: #ffffff !important; /* White icon */
+  
+  // 4. Center the icon perfectly
+  ion-icon {
+    font-size: 24px; /* Adjust size of the hamburger icon inside */
+  }
+}
+
+.menu img{
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+  margin: 1%;
+}
+
+#user-greeting{
+  font-family: 'Poppins', sans-serif;
+  --min-height: auto;
+  padding: 0;
+  margin-top: 2%;
+}
+#user-greeting h2{
+  padding: 0;
+  margin: 0;
+  margin-left: 2%;
+  color: #FFFFFF;
+  font-size: 28px;
+  font-weight: 500;       /* Medium / slightly bold weight */
+  letter-spacing: -0.5px
+}
+#user-greeting p{
+  color: #7A7C80;         /* Muted, low-contrast dark gray/silver */
+  font-size: 14px;
+  font-weight: 400;       /* Regular weight */
+  letter-spacing: 0.2px;
+  padding: 0;
+  margin-top: 8px;
+  margin-left: 2%;
+}
+
+.category-scroll-container {
+  display: flex;
+  gap: 12px;                  /* Space between buttons */
+  overflow-x: auto;          /* Enables horizontal scrolling */
+  scroll-behavior: smooth;    /* Smooth snapping/scrolling */
+  padding: 10px 20px;         /* Padding so buttons don't clip at edges */
+  
+  /* Hide scrollbar for Chrome, Safari and Opera */
+  &::-webkit-scrollbar {
+    display: none;
+  }
+  
+  /* Hide scrollbar for IE, Edge and Firefox */
+  -ms-overflow-style: none;  
+  scrollbar-width: none;  
+}
+
+/* Base styling for the buttons */
+.category-btn {
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  padding: 10px 24px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  white-space: nowrap;        /* CRITICAL: Prevents text wrapping to a new line */
+  background-color: rgba(255, 255, 255, 0.08);  /* Lighter dark slate from the design */
+  color: #FFFFFF;
+  transition: all 0.3s ease;
+}
+
+/* Active state ("All Type") */
+.category-btn.active {
+  background-color: #FF7A00;  /* Vibrant orange accent */
+  color: #FFFFFF;
+}
+#search-items{
+  --background: #1e1e1e;
+  --placeholder-color: gray;
+  --border-radius: 15px;
+  
+}
+.add-to-favourites{
+  width: 40px !important;
+  height: 40px !important;
+  --border-radius: 50% !important;
+
+  // 2. Strip default platform paddings and min-widths
+  --padding-top: 0px !important;
+  --padding-bottom: 0px !important;
+  --padding-start: 0px !important;
+  --padding-end: 0px !important;
+  margin: 0;
+  min-width: 40px !important; /* Prevents iOS/Android shrinking */
+
+  // 3. Styling (Matching your dark theme)
+  --background: rgba(255, 255, 255, 0.08) !important; /* Subtle translucent background */
+  --color: #ffffff !important; /* White icon */
+  
+  // 4. Center the icon perfectly
+  ion-icon {
+    font-size: 20px; /* Adjust size of the hamburger icon inside */
+  }
+}
+.add-to-favourites img{
+  filter: brightness(0) invert(1);
+}
+#items{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px;
+  font-family: 'Poppins', sans-serif;
+}
+#items ion-card{
+  padding: 5%;
+  border-radius: 25px;
+  font-family: sans-serif;
+  width: 100%;
+  height: 450px;
+  background-size: cover;     /* Scales image to fully cover the div */
+  background-position: center; /* Centers the image within the container */
+  background-repeat: no-repeat; /* Prevents the image from tiling */
+  background-image: url(https://images.pexels.com/photos/35629938/pexels-photo-35629938.jpeg);
+}
+  
+
+.explore-button{
+  --background: #FF7A00;
+  --color: #000;
+  width: 80%;
+  --border-radius: 40px;
+  left: 10%;
+  right: 10%;
+  border: 1.5px solid rgba(0, 0, 0,0.5);
+  border-radius: 40px;
+  font-family: 'Poppins', sans-serif;
+  font-size: large;
+  font-weight: 900;
+}
+.item h2{
+  color: #ffffff !important;   /* Hard override to pure white */
+  font-size: 24px;
+  font-weight: 800;
+  /* Creates a dark backdrop halo just behind the text numbers */
+  text-shadow: 0px 2px 8px rgba(0, 0, 0, 0.8), 
+               0px 0px 4px rgba(0, 0, 0, 0.6);
+}
+
+.rating-out-of-5, .total-reviews{
+  backdrop-filter: blur(4px); /* Blurs the food image slightly behind the text */
+  -webkit-backdrop-filter: blur(4px);
+  
+  /* Layout adjustments to fit nicely below the price */
+  padding: 4px 10px;
+  border-radius: 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 4px;
+
+  color: #e0e0e0 !important; /* Makes the gray text slightly brighter off-white */
+  font-size: 13px;
+  font-weight: 500;
+}
+.nav-btn {
+  /* Use viewport units (vw) or % for responsive scaling */
+  width: 12vw; 
+  max-width: 50px; /* Prevents buttons from getting too large on big screens */
+  min-width: 40px; /* Prevents buttons from shrinking too small on tiny screens */
+  
+  /* Forces a perfect circle */
+  aspect-ratio: 1 / 1; 
+  border-radius: 50%;
+  
+  /* Styling match */
+  background-color: rgba(255,122,0, 0.6); /* Your brand orange */
+  border: none;
+  cursor: pointer;
+  
+  /* Perfect centering for the icon inside */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  /* Smooth scale transition on press */
+  transition: transform 0.2s ease, background-color 0.0s ease;
+  padding: 0; 
+}
+
+.nav-btn:active {
+  transform: scale(0.9);
+}
+
+/* Icon / Image Styling inside the button */
+.nav-btn img,
+.nav-btn svg {
+  /* Controls the size of the icon relative to the circular button */
+  width: 50%; 
+  height: 50%;
+  
+  /* Prevents image distortion */
+  object-fit: contain; 
+  
+}

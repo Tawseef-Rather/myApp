@@ -1,0 +1,130 @@
+ion-content{
+  --background: #101113;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Centers horizontally if layout is a column */
+  align-items: center;     /* Centers vertically */
+  height: 100vw;
+}
+.nav-btn {
+  /* Use viewport units (vw) or % for responsive scaling */
+  width: 12vw; 
+  max-width: 50px; /* Prevents buttons from getting too large on big screens */
+  min-width: 40px; /* Prevents buttons from shrinking too small on tiny screens */
+  
+  /* Forces a perfect circle */
+  aspect-ratio: 1 / 1; 
+  border-radius: 50%;
+  
+  /* Styling match */
+  background-color: rgba(255,122,0, 0.6); /* Your brand orange */
+  border: none;
+  cursor: pointer;
+  
+  /* Perfect centering for the icon inside */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  /* Smooth scale transition on press */
+  transition: transform 0.2s ease, background-color 0.0s ease;
+  padding: 0; 
+}
+
+.nav-btn:active {
+  transform: scale(0.9);
+}
+
+/* Icon / Image Styling inside the button */
+.nav-btn img {
+  /* Controls the size of the icon relative to the circular button */
+  width: 50%; 
+  height: 50%;
+  
+  /* Prevents image distortion */
+  object-fit: contain; 
+  
+}
+
+#login-screen{
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Centers vertically */
+  align-items: center;     /* Centers horizontally */
+  
+  width: 100%;
+  height: 100%;            /* Forces it to take the full viewport height */
+  box-sizing: border-box;
+  color: white;
+}
+
+.login-box {
+  border: 0.5px solid #FF7A00;
+  border-radius: 24px;
+  width: 290px;           /* Slightly wider for a better aspect ratio */
+  padding: 32px 24px;     /* More breathing room on top and bottom */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  background-color: #000000;
+}
+
+/* Ensure the h2 doesn't bring stray margins that throw off the padding spacing */
+/* Bypasses Ionic's auto-tinting on images */
+.user-icon {
+  filter: invert(47%) sepia(87%) saturate(2462%) hue-rotate(1deg) brightness(101%) contrast(106%) !important;
+  -webkit-filter: invert(47%) sepia(87%) saturate(2462%) hue-rotate(1deg) brightness(101%) contrast(106%) !important;
+  width: 60px;
+  height: 60px;
+  margin-bottom: 8px;
+}
+/* Style the item container */
+.custom-input-item {
+  --background: #1a1a1a;
+  --color: #ffffff;
+  
+  border: 1px solid #333333;
+  border-radius: 10px;     
+  width: 100%;
+  height: 45px;            
+  
+  /* Remove side padding limits so the text can truly center */
+  --padding-start: 5px !important;
+  --padding-end: 0px !important;
+}
+
+/* Target the actual Ionic input and its inner native element */
+.custom-input-item ion-input {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  /* 1. Center the text and the label perfectly */
+    text-align: center;
+  
+  /* 2. Force the text color to stay white even when clicked/focused */
+    --color: #ffffff !important;
+    --color-focused: #ffffff !important;
+    --placeholder-color: #ffffff;
+    
+    /* 3. Force the floating/stacked label to stay white and centered too */
+    --label-color: #ffffff !important;
+    --label-color-focused: #ffffff !important; /* Turns orange when you type */
+    
+    font-size: 0.85rem;
+}
+
+.submit{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    --background: #FF7A00;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 900;
+}
+.or-login{
+    height: 30px;
+    width: 30px;
+}

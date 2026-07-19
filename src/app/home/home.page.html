@@ -1,0 +1,168 @@
+<ion-content fullscreen="true">
+  <header class="head">
+    <div class="header-toolbar" >
+      <div id="header">
+        <div id="top-head">
+          <ion-button (click)="goToLogin()" class="avatar">
+            <img class="user-profile-icon" src="https://cdn-icons-png.flaticon.com/128/4140/4140061.png">
+          </ion-button>
+          <div id="location">
+            <img class="location-icon" src="https://cdn-icons-png.flaticon.com/128/2838/2838912.png" alt="">
+            <span class="user-location" style="font-family: 'poppins', sans-serif; font-size: 16px; font-weight: 400; color: #a0a0a0; gap: 6px;">  Tral, Pulwama</span>
+          </div>
+          <ion-button class="menu">
+            <img src="https://cdn-icons-png.flaticon.com/128/9070/9070524.png">
+          </ion-button>
+        </div>
+        <div id="user-greeting">
+          <h2>Hello, Tawseef</h2>
+          <p>Let's Explore Foodie World</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="category-scroll-container">
+    <button class="category-btn active">All Type</button>
+    <button class="category-btn">Sashimi</button>
+    <button class="category-btn">Nigiri</button>
+    <button class="category-btn">Temaki</button>
+    <button class="category-btn">Uramaki</button>
+  </div>
+
+  <ion-searchbar id="search-items" placeholder="Search items"></ion-searchbar>
+  <div id="items">
+    <ion-card class="item" style="background-image: url(https://t3.ftcdn.net/jpg/06/16/40/00/240_F_616400046_1nMcFa8HNggwyiWfIG8BvRn1xLpEdb3w.jpg);">
+      <div class="item-details" style="display: flex; justify-content: space-between; z-index: 100; position: absolute; width: 85%; box-sizing: border-box;">
+        <div style="margin: 1% 0 0 0.5%;">
+          <h2 style="margin: 2px;">$100</h2> 
+          <img class="rating-icon" src="https://cdn-icons-png.flaticon.com/128/12709/12709532.png" style="width: 15px; height: 15px;">
+          <span class="rating-out-of-5"> 4.9/5</span>
+          <span class="total-reviews">(500+ Reviews)</span>
+        </div>
+        <ion-button class="add-to-favourites">
+            <img src="https://cdn-icons-png.flaticon.com/128/2767/2767003.png" style="width: 70%; height: 70%;">
+        </ion-button>
+        
+      </div>
+      <ion-button style="position: absolute; top: 90%;" class="explore-button">Explore</ion-button>
+    </ion-card>
+
+    <ion-card class="item" style="background-image: url(https://t3.ftcdn.net/jpg/04/46/68/22/240_F_446682265_Kyce4cA4ddP38mcVr5u0UnQOZEZolfaI.jpg);">
+      <div class="item-details" style="display: flex; justify-content: space-between; z-index: 100; position: absolute; width: 85%; box-sizing: border-box;">
+        <div style="margin: 1% 0 0 0.5%;">
+          <h2 style="margin: 2px;">$175</h2> 
+          <img class="rating-icon" src="https://cdn-icons-png.flaticon.com/128/12709/12709532.png" style="width: 15px; height: 15px;">
+          <span class="rating-out-of-5"> 4.8/5</span>
+          <span class="total-reviews"> (300+ Reviews)</span>
+        </div>
+        <ion-button class="add-to-favourites">
+            <img src="https://cdn-icons-png.flaticon.com/128/2767/2767003.png" style="width: 70%; height: 70%;">
+        </ion-button>
+        
+      </div>
+      <ion-button style="position: absolute; top: 90%;" class="explore-button">Explore</ion-button>
+    </ion-card>
+
+    <ion-card class="item" style="background-image: url(https://t3.ftcdn.net/jpg/02/54/44/58/240_F_254445883_uapiuIOJN7uiib4k6U0Sxcag2qtAMVI7.jpg);">
+      <div class="item-details" style="display: flex; justify-content: space-between; z-index: 100; position: absolute; width: 85%; box-sizing: border-box;">
+        <div style="margin: 1% 0 0 0.5%;">
+          <h2 style="margin: 2px;">$95</h2> 
+          <img class="rating-icon" src="https://cdn-icons-png.flaticon.com/128/12709/12709532.png" style="width: 15px; height: 15px;">
+          <span class="rating-out-of-5"> 4.2/5</span>
+          <span class="total-reviews"> (800+ Reviews)</span>
+        </div>
+        <ion-button class="add-to-favourites">
+            <img src="https://cdn-icons-png.flaticon.com/128/2767/2767003.png" style="width: 70%; height: 70%;">
+        </ion-button>
+        
+      </div>
+      <ion-button style="position: absolute; top: 90%;" class="explore-button">Explore</ion-button>
+    </ion-card>
+
+
+    <ion-card class="item" style="background-image: url(https://t4.ftcdn.net/jpg/20/88/43/91/240_F_2088439119_RjJdHwUU9LammSSyMzL2JpLVUMi9JBUG.jpg);">
+      <div class="item-details" style="display: flex; justify-content: space-between; z-index: 100; position: absolute; width: 85%; box-sizing: border-box;">
+        <div style="margin: 1% 0 0 0.5%;">
+          <h2 style="margin: 2px;">$145</h2> 
+          <img class="rating-icon" src="https://cdn-icons-png.flaticon.com/128/12709/12709532.png" style="width: 15px; height: 15px;">
+          <span class="rating-out-of-5"> 4.7/5</span>
+          <span class="total-reviews"> (900+ Reviews)</span>
+        </div>
+        <ion-button class="add-to-favourites">
+            <img src="https://cdn-icons-png.flaticon.com/128/2767/2767003.png" style="width: 70%; height: 70%;">
+        </ion-button>
+        
+      </div>
+      <ion-button style="position: absolute; top: 90%;" class="explore-button">Explore</ion-button>
+    </ion-card>
+
+    <ion-card class="item" style="background-image: url(https://t3.ftcdn.net/jpg/01/62/17/02/240_F_162170213_LsFwrvLQGQUGxhFI5ZCWFMIqmsLm7v0I.jpg);">
+      <div class="item-details" style="display: flex; justify-content: space-between; z-index: 100; position: absolute; width: 85%; box-sizing: border-box;">
+        <div style="margin: 1% 0 0 0.5%;">
+          <h2 style="margin: 2px;">$50</h2> 
+          <img class="rating-icon" src="https://cdn-icons-png.flaticon.com/128/12709/12709532.png" style="width: 15px; height: 15px;">
+          <span class="rating-out-of-5"> 4/5</span>
+          <span class="total-reviews"> (150+ Reviews)</span>
+        </div>
+        <ion-button class="add-to-favourites">
+            <img src="https://cdn-icons-png.flaticon.com/128/2767/2767003.png" style="width: 70%; height: 70%;">
+        </ion-button>
+        
+      </div>
+      <ion-button style="position: absolute; top: 90%;" class="explore-button">Explore</ion-button>
+    </ion-card>
+
+    <ion-card class="item" style="background-image: url(https://t4.ftcdn.net/jpg/04/11/24/63/240_F_411246323_DJ9Mx2mSsf91MEXSFFLxqIy0a7oHFEAJ.jpg);">
+      <div class="item-details" style="display: flex; justify-content: space-between; z-index: 100; position: absolute; width: 85%; box-sizing: border-box;">
+        <div style="margin: 1% 0 0 0.5%;">
+          <h2 style="margin: 2px;">$69</h2> 
+          <img class="rating-icon" src="https://cdn-icons-png.flaticon.com/128/12709/12709532.png" style="width: 15px; height: 15px;">
+          <span class="rating-out-of-5"> 4.0/5</span>
+          <span class="total-reviews"> (500+ Reviews)</span>
+        </div>
+        <ion-button class="add-to-favourites">
+            <img src="https://cdn-icons-png.flaticon.com/128/2767/2767003.png" style="width: 70%; height: 70%;">
+        </ion-button>
+        
+      </div>
+      <ion-button style="position: absolute; top: 90%;" class="explore-button">Explore</ion-button>
+    </ion-card>
+
+    <ion-card class="item" style="background-image: url(https://images.pexels.com/photos/35629938/pexels-photo-35629938.jpeg);">
+      <div class="item-details" style="display: flex; justify-content: space-between; z-index: 100; position: absolute; width: 85%; box-sizing: border-box;">
+        <div style="margin: 1% 0 0 0.5%;">
+          <h2 style="margin: 2px;">$35</h2> 
+          <img class="rating-icon" src="https://cdn-icons-png.flaticon.com/128/12709/12709532.png" style="width: 15px; height: 15px;">
+          <span class="rating-out-of-5"> 4.5/5</span>
+          <span class="total-reviews"> (350+ Reviews)</span>
+        </div>
+        <ion-button class="add-to-favourites">
+            <img src="https://cdn-icons-png.flaticon.com/128/2767/2767003.png" style="width: 70%; height: 70%;">
+        </ion-button>
+        
+      </div>
+      <ion-button style="position: absolute; top: 90%;" class="explore-button">Explore</ion-button>
+    </ion-card>
+
+  </div>
+</ion-content>
+
+<ion-footer>
+  <ion-toolbar style="--background: rgba(255, 255, 255, 0.08) !important; box-sizing: border-box;">
+    <ion-buttons style="display: flex; justify-content: space-around; align-items: center; width: 100%;">
+      <ion-button class="nav-btn">
+        <img src="https://cdn-icons-png.flaticon.com/128/1946/1946436.png" alt="home">
+      </ion-button>
+      <ion-button class="nav-btn">
+        <img src="https://cdn-icons-png.flaticon.com/128/665/665865.png" alt="cart">
+      </ion-button>
+      <ion-button class="nav-btn">
+        <img src="https://cdn-icons-png.flaticon.com/128/2767/2767003.png" alt="Wish-list">
+      </ion-button>
+      <ion-button class="nav-btn">
+        <img src="https://cdn-icons-png.flaticon.com/128/3602/3602123.png" alt="home">
+      </ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-footer>

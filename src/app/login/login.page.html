@@ -1,0 +1,53 @@
+<ion-content [fullscreen]="true">
+  <form id="login-screen" (ngSubmit) = "onLoginSubmit()">
+    <div class="login-box">
+      <img src="https://img.icons8.com/?size=160&id=ywULFSPkh4kI&format=png" class="user-icon">
+
+          <!-- Username/Number Input -->
+      <ion-item lines="none" class="custom-input-item">
+        <ion-input type="text" label="User Name" label-placement="floating" name="username" [(ngModel)] = "userData.username" required></ion-input>
+      </ion-item>
+
+      <!-- Password Input -->
+      <ion-item lines="none" class="custom-input-item">
+        <ion-input type="password" label="Password" label-placement="floating" name="password" [(ngModel)] = "userData.password" required></ion-input>
+      </ion-item>
+
+      <ion-button type="submit" class="submit">Login</ion-button>
+      <button type="button" style="padding: 0; margin: 0; color: #6e6e6e; background: none;">Forget password</button>
+      <div style="display: flex; justify-content: center; align-items: center; flex-direction: column;">
+        <p>Or Login With</p>
+        <ion-buttons>
+          <ion-button>
+            <img class="or-login" src="https://img.icons8.com/?size=96&id=17949&format=png">
+          </ion-button>
+          <ion-button>
+            <img class="or-login" src="https://img.icons8.com/?size=96&id=uLWV5A9vXIPu&format=png" (click)="signInWithFacebook()">
+          </ion-button>
+          <ion-button>
+            <img class="or-login" src="https://img.icons8.com/?size=96&id=13930&format=png" (click)="signInWithLinkedin()">
+          </ion-button>
+        </ion-buttons>
+      </div>
+    </div>
+  </form>
+</ion-content>
+
+<ion-footer>
+  <ion-toolbar style="--background: rgba(255, 255, 255, 0.08) !important; box-sizing: border-box;">
+    <ion-buttons style="display: flex; justify-content: space-around; align-items: center; width: 100%;">
+      <ion-button class="nav-btn" (click)="goToHome()">
+        <img src="https://cdn-icons-png.flaticon.com/128/1946/1946436.png" alt="home">
+      </ion-button>
+      <ion-button class="nav-btn">
+        <img src="https://cdn-icons-png.flaticon.com/128/665/665865.png" alt="cart">
+      </ion-button>
+      <ion-button class="nav-btn">
+        <img src="https://cdn-icons-png.flaticon.com/128/2767/2767003.png" alt="Wish-list">
+      </ion-button>
+      <ion-button class="nav-btn">
+        <img src="https://cdn-icons-png.flaticon.com/128/3602/3602123.png" alt="home">
+      </ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-footer>
